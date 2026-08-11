@@ -1,0 +1,6 @@
+nombre,Potencia,Estado,Ubicación
+santiago,250,Apagado,Planta Principal
+Generador Diésel 02,250 kva,Encendido,Planta Secundaria
+Generador Portátil 03,45 kva,Apagado,Taller
+Generador Diésel 02,250 kva,Encendido,Planta Secundaria
+Generador Portátil 03,45 kva,Apagado,Taller
